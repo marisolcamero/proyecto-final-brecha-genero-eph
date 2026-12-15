@@ -10,17 +10,18 @@ Las diferencias de ingresos entre mujeres y varones constituyen una dimensión r
 
 Este proyecto busca analizar cómo se distribuyen las diferencias de ingresos laborales entre mujeres y varones ocupados, considerando también las horas trabajadas y la participación en distintas ramas de actividad.
 
-## 2. Pregunta de investigación
+## 2. Pregunta principal de investigación
 
-¿Cómo varían las diferencias de ingresos entre mujeres y varones en el mercado laboral argentino según la rama de actividad y el nivel educativo, y qué relación tienen con las horas trabajadas?
+¿Cómo varían las diferencias de ingresos laborales entre mujeres y varones en el mercado laboral argentino según la rama de actividad económica y el nivel educativo alcanzado, y en qué medida estas diferencias se relacionan con las horas trabajadas?
 
 ### Preguntas complementarias
 
-- ¿En qué ramas de actividad se observan las mayores diferencias de ingresos?
-- ¿Cómo varían esas diferencias según el nivel educativo alcanzado?
-- ¿Qué diferencias existen en las horas trabajadas por mujeres y varones?
-- ¿Qué patrones se observan al relacionar los ingresos habituales con las horas trabajadas?
-
+- ¿Qué ramas de actividad presentan las mayores diferencias de ingresos entre mujeres y varones?
+- ¿Cómo varían las diferencias de ingresos según el nivel educativo alcanzado?
+- ¿Qué diferencias existen en la cantidad de horas trabajadas en la ocupación principal?
+- ¿En qué ramas de actividad se registra una mayor o menor participación femenina?
+- ¿Las diferencias de ingresos se mantienen al considerar las horas trabajadas?
+  
 ## 3. Objetivo del análisis
 
 Analizar las diferencias de ingresos laborales entre mujeres y varones ocupados en Argentina, considerando la rama de actividad, el nivel educativo y las horas trabajadas.
@@ -66,19 +67,20 @@ Se utiliza el archivo de registros individuales correspondiente al primer trimes
 
 Los códigos, categorías y universos de cada variable se documentan en el diccionario de variables y se verifican con los diseños de registro oficiales del INDEC.
 
-## 7. Indicadores de análisis
+## 7. KPIs e indicadores clave del análisis
 
-Se prevé construir los siguientes indicadores:
+Se construirán los siguientes indicadores para evaluar las diferencias de ingresos laborales entre mujeres y varones:
 
-1. **Ingreso habitual de la ocupación principal:** comparación de los ingresos de mujeres y varones.
-2. **Brecha porcentual de ingresos:** diferencia relativa entre los ingresos promedio de varones y mujeres.
-3. **Participación femenina por rama de actividad:** proporción de mujeres dentro de las personas ocupadas de cada rama.
-4. **Ingresos según nivel educativo y sexo:** comparación de ingresos entre grupos educativos.
-5. **Horas trabajadas:** comparación de las horas de la ocupación principal por sexo y rama de actividad.
-6. **Ingreso horario aproximado:** indicador exploratorio que relaciona el ingreso habitual con las horas trabajadas en la semana de referencia.
+1. **Brecha porcentual de ingresos laborales:** diferencia relativa entre el ingreso promedio ponderado de varones y mujeres.
+2. **Ingreso promedio por sexo y rama de actividad:** comparación de ingresos habituales según sector económico.
+3. **Brecha de ingresos por rama de actividad:** identificación de las diferencias relativas entre mujeres y varones en cada rama.
+4. **Brecha de ingresos según nivel educativo:** comparación de ingresos dentro de cada nivel de formación alcanzado.
+5. **Participación femenina por rama de actividad:** proporción de mujeres dentro del total de personas ocupadas de cada sector.
+6. **Diferencia de horas trabajadas:** comparación de las horas promedio de la ocupación principal entre mujeres y varones.
 
-Los indicadores se calcularán considerando los ponderadores correspondientes y documentando los criterios de tratamiento de valores faltantes y códigos especiales.
+Como indicador complementario se explorará el ingreso horario aproximado, relacionando el ingreso habitual de la ocupación principal con las horas trabajadas en la semana de referencia.
 
+Los indicadores se calcularán considerando los ponderadores correspondientes de la EPH, los universos de cada variable y el tratamiento documentado de los valores no válidos o no declarados.
 ## 8. Metodología y herramientas
 
 El análisis se desarrolla en Google Colab mediante Python.
