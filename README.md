@@ -1,82 +1,131 @@
-# Proyecto Final — Data Analysis con Python
+# Proyecto Final — Análisis de Datos con Python
 
-## Brecha de ingresos de género en el mercado laboral argentino (2021-2025)
+# Brecha de ingresos de género en el mercado laboral argentino
 
-### 1. Problema de investigación
+**Análisis por rama de actividad y nivel educativo a partir de la Encuesta Permanente de Hogares (EPH), primer trimestre de 2024.**
 
-Las diferencias de ingresos entre varones y mujeres constituyen una problemática relevante del mercado laboral. Estas diferencias pueden variar según la actividad económica, el nivel educativo alcanzado y las características de las ocupaciones.
+## 1. Problema de investigación
 
-El propósito de este proyecto es analizar cómo se distribuyen esas diferencias y qué sectores presentan mayores brechas de ingresos.
+Las diferencias de ingresos entre mujeres y varones constituyen una dimensión relevante de las desigualdades del mercado laboral. Estas diferencias pueden variar según la rama de actividad económica, el nivel educativo alcanzado y las características de las ocupaciones.
 
-### 2. Pregunta de investigación
+Este proyecto busca analizar cómo se distribuyen las diferencias de ingresos laborales entre mujeres y varones ocupados, considerando también las horas trabajadas y la participación en distintas ramas de actividad.
 
-¿Cómo varía la brecha de ingresos laborales entre varones y mujeres en Argentina según la rama de actividad y el nivel educativo, y cómo evolucionó entre 2021 y 2025?
+## 2. Pregunta de investigación
 
-Como preguntas complementarias se analizará:
+¿Cómo varían las diferencias de ingresos entre mujeres y varones en el mercado laboral argentino según la rama de actividad y el nivel educativo, y qué relación tienen con las horas trabajadas?
 
-- ¿En qué ramas de actividad se registran las mayores diferencias de ingresos?
+### Preguntas complementarias
+
+- ¿En qué ramas de actividad se observan las mayores diferencias de ingresos?
 - ¿Cómo varían esas diferencias según el nivel educativo alcanzado?
-- ¿Las diferencias se mantienen cuando se considera la cantidad de horas trabajadas?
+- ¿Qué diferencias existen en las horas trabajadas por mujeres y varones?
+- ¿Qué patrones se observan al relacionar los ingresos habituales con las horas trabajadas?
 
-### 3. Rol profesional y audiencia
+## 3. Objetivo del análisis
 
-Consultora externa que asesora a una fundación educativa en la identificación de sectores económicos y perfiles educativos donde convendría focalizar programas de formación y becas.
+Analizar las diferencias de ingresos laborales entre mujeres y varones ocupados en Argentina, considerando la rama de actividad, el nivel educativo y las horas trabajadas.
 
-El análisis buscará aportar información que permita orientar decisiones sobre oportunidades de capacitación y desarrollo laboral.
+El propósito aplicado es aportar información que pueda orientar a una fundación educativa en la identificación de sectores económicos y perfiles educativos relevantes para focalizar programas de formación y becas.
 
-### 4. Dataset y fuente de información
+## 4. Alcance del proyecto
 
+- **Período principal:** primer trimestre de 2024.
 - **Fuente:** Instituto Nacional de Estadística y Censos (INDEC).
 - **Encuesta:** Encuesta Permanente de Hogares (EPH).
-- **Base:** individual, total de aglomerados urbanos.
-- **Período propuesto:** primer trimestre de cada año, entre 2021 y 2025.
+- **Base utilizada:** microdatos individuales.
+- **Cobertura:** total de aglomerados urbanos relevados por la EPH.
 - **Unidad de análisis:** personas ocupadas.
+- **Ampliación posible:** comparación con el primer trimestre de 2025, sujeta a disponibilidad de tiempo y validación de comparabilidad de las bases.
+
+La comparación con 2025, si se incorpora, será complementaria y no reemplazará el análisis principal de 2024.
+
+## 5. Fuente de información
+
+Los datos se obtienen de las bases de microdatos de la Encuesta Permanente de Hogares publicadas por el INDEC.
 
 Fuente oficial: https://www.indec.gob.ar/Institucional/Indec/BasesDeDatos
 
-### 5. Variables principales
+Se utiliza el archivo de registros individuales correspondiente al primer trimestre de 2024. La documentación metodológica y el diseño de registro del INDEC se emplean para identificar las variables, sus universos y sus códigos.
 
-- Sexo.
-- Condición de actividad.
-- Ingreso habitual de la ocupación principal.
-- Horas trabajadas en la ocupación principal.
-- Nivel educativo alcanzado.
-- Rama de actividad económica.
-- Factores de expansión y ponderadores de ingresos.
+## 6. Variables principales
 
-Los nombres definitivos de las variables y sus códigos se verificarán en los diseños de registro del INDEC.
+| Dimensión | Variable |
+|---|---|
+| Sexo | CH04 |
+| Edad | CH06 |
+| Nivel educativo | NIVEL_ED |
+| Condición de actividad | ESTADO |
+| Categoría ocupacional | CAT_OCUP |
+| Ingreso habitual de la ocupación principal | P21 |
+| Horas trabajadas en la ocupación principal | PP3E_TOT |
+| Horas trabajadas en otras ocupaciones | PP3F_TOT |
+| Rama de actividad | PP04B_COD |
+| Intensidad de la ocupación | INTENSI |
+| Ponderador general | PONDERA |
+| Ponderador asociado al ingreso P21 | PONDIIO |
 
-### 6. Indicadores (KPIs)
+Los códigos, categorías y universos de cada variable se documentan en el diccionario de variables y se verifican con los diseños de registro oficiales del INDEC.
 
-1. Brecha porcentual de ingresos mensuales entre varones y mujeres.
-2. Brecha aproximada de ingresos por hora trabajada.
-3. Participación femenina por rama de actividad.
-4. Ingresos reales según nivel educativo y sexo.
+## 7. Indicadores de análisis
 
-### 7. Metodología
+Se prevé construir los siguientes indicadores:
 
-Se utilizará Python y sus bibliotecas Pandas, Matplotlib y Seaborn para realizar:
+1. **Ingreso habitual de la ocupación principal:** comparación de los ingresos de mujeres y varones.
+2. **Brecha porcentual de ingresos:** diferencia relativa entre los ingresos promedio de varones y mujeres.
+3. **Participación femenina por rama de actividad:** proporción de mujeres dentro de las personas ocupadas de cada rama.
+4. **Ingresos según nivel educativo y sexo:** comparación de ingresos entre grupos educativos.
+5. **Horas trabajadas:** comparación de las horas de la ocupación principal por sexo y rama de actividad.
+6. **Ingreso horario aproximado:** indicador exploratorio que relaciona el ingreso habitual con las horas trabajadas en la semana de referencia.
 
-- Exploración y validación de los datos.
-- Limpieza y preparación de las bases.
-- Análisis exploratorio y estadístico descriptivo.
-- Construcción de indicadores.
-- Comparaciones por sexo, rama de actividad y nivel educativo.
-- Análisis de la evolución temporal.
-- Visualización e interpretación de resultados.
+Los indicadores se calcularán considerando los ponderadores correspondientes y documentando los criterios de tratamiento de valores faltantes y códigos especiales.
 
-Los ingresos serán ajustados por inflación para permitir comparaciones entre distintos años.
+## 8. Metodología y herramientas
 
-### 8. Resultados esperados
+El análisis se desarrolla en Google Colab mediante Python.
 
-Identificar las ramas de actividad y los niveles educativos donde se observan mayores diferencias de ingresos, reconocer patrones de participación laboral femenina y aportar información que pueda orientar la planificación de programas educativos y becas de formación laboral.
+Bibliotecas principales:
 
-### 9. Limitaciones
+- Pandas: lectura, limpieza, transformación y análisis de datos.
+- NumPy: operaciones numéricas.
+- Matplotlib: elaboración de gráficos.
+- Seaborn: visualización estadística.
+
+Etapas de trabajo:
+
+1. Obtención y exploración de los microdatos.
+2. Revisión del diseño de registro y del diccionario de variables.
+3. Selección de variables relevantes.
+4. Identificación de valores faltantes, códigos especiales y universos de respuesta.
+5. Preparación y validación de la población de análisis.
+6. Aplicación de ponderadores.
+7. Construcción de indicadores.
+8. Análisis comparativo por sexo, rama de actividad y nivel educativo.
+9. Elaboración de visualizaciones.
+10. Interpretación de resultados y recomendaciones.
+
+## 9. Resultados esperados
+
+Se espera identificar patrones de diferencias de ingresos entre mujeres y varones, reconocer ramas de actividad con distintas características de participación e ingresos, y analizar cómo se relacionan esas diferencias con el nivel educativo y las horas trabajadas.
+
+Los resultados servirán como insumo descriptivo para reflexionar sobre posibles áreas de intervención educativa y laboral.
+
+## 10. Limitaciones
 
 - La EPH releva información de aglomerados urbanos y no representa directamente a toda la población del país.
 - Los ingresos son declarados por las personas encuestadas.
-- Algunos cruces entre variables pueden presentar muestras reducidas.
-- Las diferencias de ingresos no demuestran por sí mismas discriminación salarial.
-- La información permite identificar asociaciones y patrones, pero no establecer relaciones causales.
-- Las horas trabajadas y los ingresos habituales tienen referencias temporales diferentes, por lo que el indicador horario será aproximado.
-En desarrollo.
+- Algunos cruces entre variables pueden presentar tamaños muestrales reducidos.
+- Las diferencias observadas no demuestran por sí mismas discriminación salarial ni relaciones causales.
+- El ingreso P21 refiere al ingreso habitual de la ocupación principal, mientras que las horas PP3E_TOT corresponden a la semana de referencia. Por este motivo, el ingreso horario calculado será aproximado y deberá interpretarse con cautela.
+- Los resultados corresponden al período analizado y no deben generalizarse automáticamente a otros años.
+
+## 11. Estructura del repositorio
+
+- `README.md`: presentación general del proyecto.
+- `proyecto_final_brecha_genero.ipynb`: notebook con el código, el análisis y las visualizaciones.
+- `data/`: documentación y archivos de datos procesados que puedan compartirse.
+- `docs/`: documentación metodológica, diccionario de variables y fuentes.
+- `presentacion/`: presentación ejecutiva del proyecto.
+
+## 12. Estado del proyecto
+
+Proyecto en desarrollo. El análisis principal corresponde al primer trimestre de 2024. La posible incorporación del primer trimestre de 2025 quedará sujeta al avance del trabajo y a la validación de comparabilidad de los datos.
