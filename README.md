@@ -28,7 +28,21 @@ Analizar las diferencias de ingresos laborales entre mujeres y varones ocupados 
 
 El propósito aplicado es aportar información que pueda orientar a una fundación educativa en la identificación de sectores económicos y perfiles educativos relevantes para focalizar programas de formación y becas.
 
-## 4. Alcance del proyecto
+## 4. Rol profesional y destinatario del análisis
+
+El proyecto se desarrolla desde el rol de una consultora externa especializada en análisis de datos, convocada por una fundación educativa.
+
+La institución destinataria busca contar con información que contribuya a orientar sus decisiones sobre programas de formación, capacitación y asignación de becas.
+
+Desde este rol, el trabajo no se limita al procesamiento estadístico de los microdatos, sino que contempla la interpretación de los resultados desde una perspectiva aplicada.
+
+Se busca identificar patrones de diferencias de ingresos laborales entre mujeres y varones, considerando la rama de actividad económica, el nivel educativo y las horas trabajadas.
+
+El destinatario principal de los resultados es el equipo directivo y de gestión de la fundación. Por este motivo, la comunicación de los hallazgos priorizará indicadores comprensibles, gráficos comparativos, conclusiones fundamentadas y recomendaciones de carácter educativo.
+
+Las recomendaciones se formularán a partir de la evidencia obtenida, distinguiendo los resultados observados de las posibles líneas de intervención institucional.
+
+## 5. Alcance del proyecto
 
 - **Período principal:** primer trimestre de 2024.
 - **Fuente:** Instituto Nacional de Estadística y Censos (INDEC).
@@ -40,7 +54,7 @@ El propósito aplicado es aportar información que pueda orientar a una fundaci�
 
 La comparación con 2025, si se incorpora, será complementaria y no reemplazará el análisis principal de 2024.
 
-## 5. Fuente de información
+## 6. Fuente de información
 
 Los datos se obtienen de las bases de microdatos de la Encuesta Permanente de Hogares publicadas por el INDEC.
 
@@ -48,7 +62,7 @@ Fuente oficial: https://www.indec.gob.ar/Institucional/Indec/BasesDeDatos
 
 Se utiliza el archivo de registros individuales correspondiente al primer trimestre de 2024. La documentación metodológica y el diseño de registro del INDEC se emplean para identificar las variables, sus universos y sus códigos.
 
-## 6. Variables principales
+## 7. Variables principales
 
 | Dimensión | Variable |
 |---|---|
@@ -67,7 +81,7 @@ Se utiliza el archivo de registros individuales correspondiente al primer trimes
 
 Los códigos, categorías y universos de cada variable se documentan en el diccionario de variables y se verifican con los diseños de registro oficiales del INDEC.
 
-## 7. KPIs e indicadores clave del análisis
+## 8. KPIs e indicadores clave del análisis
 
 Se construirán los siguientes indicadores para evaluar las diferencias de ingresos laborales entre mujeres y varones:
 
@@ -81,7 +95,7 @@ Se construirán los siguientes indicadores para evaluar las diferencias de ingre
 Como indicador complementario se explorará el ingreso horario aproximado, relacionando el ingreso habitual de la ocupación principal con las horas trabajadas en la semana de referencia.
 
 Los indicadores se calcularán considerando los ponderadores correspondientes de la EPH, los universos de cada variable y el tratamiento documentado de los valores no válidos o no declarados.
-## 8. Metodología y herramientas
+## 9. Metodología y herramientas
 
 El análisis se desarrolla en Google Colab mediante Python.
 
@@ -105,13 +119,13 @@ Etapas de trabajo:
 9. Elaboración de visualizaciones.
 10. Interpretación de resultados y recomendaciones.
 
-## 9. Resultados esperados
+## 10. Resultados esperados
 
 Se espera identificar patrones de diferencias de ingresos entre mujeres y varones, reconocer ramas de actividad con distintas características de participación e ingresos, y analizar cómo se relacionan esas diferencias con el nivel educativo y las horas trabajadas.
 
 Los resultados servirán como insumo descriptivo para reflexionar sobre posibles áreas de intervención educativa y laboral.
 
-## 10. Limitaciones
+## 11. Limitaciones
 
 - La EPH releva información de aglomerados urbanos y no representa directamente a toda la población del país.
 - Los ingresos son declarados por las personas encuestadas.
@@ -120,7 +134,7 @@ Los resultados servirán como insumo descriptivo para reflexionar sobre posibles
 - El ingreso P21 refiere al ingreso habitual de la ocupación principal, mientras que las horas PP3E_TOT corresponden a la semana de referencia. Por este motivo, el ingreso horario calculado será aproximado y deberá interpretarse con cautela.
 - Los resultados corresponden al período analizado y no deben generalizarse automáticamente a otros años.
 
-## 11. Estructura del repositorio
+## 12. Estructura del repositorio
 
 - `README.md`: presentación general del proyecto.
 - `proyecto_final_brecha_genero.ipynb`: notebook con el código, el análisis y las visualizaciones.
@@ -128,6 +142,6 @@ Los resultados servirán como insumo descriptivo para reflexionar sobre posibles
 - `docs/`: documentación metodológica, diccionario de variables y fuentes.
 - `presentacion/`: presentación ejecutiva del proyecto.
 
-## 12. Estado del proyecto
+## 13. Estado del proyecto
 
 Proyecto en desarrollo. El análisis principal corresponde al primer trimestre de 2024. La posible incorporación del primer trimestre de 2025 quedará sujeta al avance del trabajo y a la validación de comparabilidad de los datos.
