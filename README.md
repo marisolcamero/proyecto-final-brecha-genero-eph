@@ -30,6 +30,15 @@ Se recomienda ejecutar el notebook desde el inicio y respetar el orden de las ce
 - Los microdatos originales se obtienen desde el repositorio público de GitHub.
 - El notebook utiliza Python y las bibliotecas Pandas, NumPy y Matplotlib, entre otras.
 - Los cambios realizados en Google Colab no se guardan automáticamente en GitHub. Para publicar una versión modificada, es necesario volver a guardar y subir el notebook al repositorio.**Análisis por rama de actividad y nivel educativo a partir de la Encuesta Permanente de Hogares (EPH), primer trimestre de 2024.**
+  
+ ## Presentación del proyecto
+
+La presentación expone los principales resultados del análisis, los indicadores construidos, los hallazgos por nivel educativo y rama de actividad, y las recomendaciones derivadas del relevamiento.
+
+- [Ver presentación final en Google Slides](https://docs.google.com/presentation/d/1AdE1zisIoxgu2s_oEWb0RVZPEoyT2kxd9bc6T1a2vdQ/edit?usp=sharing)
+
+- [Consultar notebook de análisis en Google Colab](https://colab.research.google.com/github/marisolcamero/proyecto-final-brecha-genero-eph/blob/main/docs/proyecto_final_brecha_genero.ipynb)
+ 
 
 ## 1. Problema de investigación
 
