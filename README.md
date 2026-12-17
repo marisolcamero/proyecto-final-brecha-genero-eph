@@ -2,7 +2,34 @@
 
 # Brecha de ingresos de género en el mercado laboral argentino
 
-**Análisis por rama de actividad y nivel educativo a partir de la Encuesta Permanente de Hogares (EPH), primer trimestre de 2024.**
+## Cómo acceder y ejecutar el proyecto
+
+El análisis se encuentra desarrollado en un notebook de Google Colab, disponible en este repositorio.
+
+### Acceso directo al notebook
+
+[**Abrir proyecto en Google Colab**](https://colab.research.google.com/github/marisolcamero/proyecto-final-brecha-genero-eph/blob/main/docs/proyecto_final_brecha_genero.ipynb)
+
+Al seleccionar el enlace, el notebook se abrirá directamente en Google Colab.
+
+### Instrucciones para ejecutar el análisis
+
+1. Abrir el notebook mediante el enlace anterior.
+2. Esperar a que se cargue el entorno de Google Colab.
+3. En el menú superior, seleccionar **Entorno de ejecución**.
+4. Elegir **Reiniciar sesión y ejecutar todo**.
+5. Confirmar la ejecución si Google Colab lo solicita.
+6. Esperar a que finalicen todas las celdas para visualizar los resultados, las tablas de indicadores y los gráficos.
+
+Se recomienda ejecutar el notebook desde el inicio y respetar el orden de las celdas para garantizar la correcta creación de las variables y los resultados.
+
+### Requisitos y datos
+
+- Se requiere una cuenta de Google para utilizar Google Colab.
+- No es necesario instalar Python ni las bibliotecas utilizadas.
+- Los microdatos originales se obtienen desde el repositorio público de GitHub.
+- El notebook utiliza Python y las bibliotecas Pandas, NumPy y Matplotlib, entre otras.
+- Los cambios realizados en Google Colab no se guardan automáticamente en GitHub. Para publicar una versión modificada, es necesario volver a guardar y subir el notebook al repositorio.**Análisis por rama de actividad y nivel educativo a partir de la Encuesta Permanente de Hogares (EPH), primer trimestre de 2024.**
 
 ## 1. Problema de investigación
 
